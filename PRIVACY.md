@@ -33,8 +33,7 @@ Note: Apple's frameworks may have their own data handling at the OS level. See [
 ### Photo Library — Add Only
 Used to save your exported videos to the Photos app. "Add Only" access means Lappaa cannot read or browse your existing photos.
 
-### Photo Library — Read
-Required when you choose to import a video from your Photo Library. Only accessed when you explicitly trigger this action.
+To bring in a photo or a video, you choose it in Apple's photo picker. Lappaa gets only the files you choose, so it doesn't ask for access to your library.
 
 ### Notifications
 Optional. Used to show the recording status on your Lock Screen and Dynamic Island, and to tell you when an export is ready. No content is delivered from a remote server.
@@ -43,7 +42,7 @@ Optional. Used to show the recording status on your Lock Screen and Dynamic Isla
 
 ## Image Generation
 
-Lappaa makes images only when you ask, with Apple's Image Playground. On iOS 26 and iPadOS 26 this happens on your device. On iOS 27 and iPadOS 27 Apple makes the images on its Private Cloud Compute, so your prompt is sent to Apple. This is off until you turn it on in Settings > Image Generation. We receive neither the prompt nor the image. See [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
+Lappaa makes images only when you ask, with Apple's Image Playground. On iOS 26 and iPadOS 26 this happens on your device. On iOS 27 and iPadOS 27 Apple makes the images on its Private Cloud Compute, so your prompt is sent to Apple. This is off until you turn it on in Lappaa's **Settings › Image Generation**. We receive neither the prompt nor the image. See [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
 
 ---
 
@@ -52,6 +51,14 @@ Lappaa makes images only when you ask, with Apple's Image Playground. On iOS 26 
 Lappaa can download an optional speech recognition model. The file comes from Hugging Face, which sees your IP address, as any website does. Your recordings are not sent: the model runs on your device.
 
 iOS may also download language files from Apple for speech recognition and translation.
+
+---
+
+## Crash Reports
+
+After a crash or a long hang, iOS can give Lappaa a technical report. It is kept on your device, in Lappaa's **Settings › Diagnostics**. Nothing is sent automatically: you can share a report with the developer, or delete it.
+
+If you have chosen to share analytics with app developers in the iOS Settings, Apple may also pass crash reports and usage statistics on to us, as for any app. See [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
 
 ---
 
@@ -68,6 +75,7 @@ Lappaa stores locally:
 - Draft projects (trim points, text, layout, visualizer settings)
 - Exported video files
 - App settings and preferences
+- Crash reports from iOS
 
 This data is protected by your device's encryption when the device is locked. Lappaa does not use iCloud sync. A backup file is made only when you ask, and goes where you choose to save it.
 
@@ -93,7 +101,7 @@ Lappaa is developed in Europe and built with GDPR compliance as a structural def
 
 ## Children
 
-Lappaa is not directed at children under 13. Since no personal data is collected from any user, this is inherently satisfied.
+Lappaa does not collect personal data from anyone, children included.
 
 ---
 
@@ -105,7 +113,7 @@ If this policy changes in a meaningful way, the date above will be updated. Give
 
 ## Contact
 
-Questions? Visit the [Support page](SUPPORT.md) or open an issue in this repository.
+Questions? Visit the [Support page](SUPPORT.md) or write to support at lappaa.com.
 
 ---
 
