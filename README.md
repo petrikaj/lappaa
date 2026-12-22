@@ -8,7 +8,7 @@
 
 <p align="center">
   <strong>Turn your voice into video</strong><br>
-  You talk. It becomes a video with captions, in a look you chose once.
+  As quick as a voice message. As finished as a video.
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://apps.apple.com/app/id6756935311"><img src="https://img.shields.io/badge/Platform-iOS_|_iPadOS-black?logo=apple" alt="Platform"></a>
+  <a href="https://apps.apple.com/app/id6756935311"><img src="https://img.shields.io/badge/Platform-iOS_|_iPadOS_|_macOS-black?logo=apple" alt="Platform"></a>
   <a href="https://lappaa.com"><img src="https://img.shields.io/badge/Website-lappaa.com-red" alt="Website"></a>
   <a href="https://lappaa.com/llms.txt"><img src="https://img.shields.io/badge/llms.txt-Available-green" alt="llms.txt"></a>
   <a href="https://apps.apple.com/app/id6756935311"><img src="https://img.shields.io/badge/Price-Free_with_Pro-orange" alt="Pricing"></a>
@@ -35,8 +35,10 @@
 
 ## What is Lappaa?
 
-**Lappaa** turns something you say into a video people can watch with the sound off. Record your voice, film yourself or import a file, on an iPhone, an iPad or a Mac with Apple silicon. Lappaa adds the captions, the background and a visualiser that moves with your voice. Trim the ends and send it.
+**Lappaa** turns something you say into a finished video, in one take. Record your voice, film yourself or import a file, on an iPhone, an iPad or a Mac with Apple silicon. When you stop, the captions, the background and a visualiser that moves with your voice are there. Trim the ends and send it.
 
+- **One take, under a minute.** Editing apps start with footage. Lappaa starts with what you want to say.
+- **One app.** Teleprompter, recorder, captions, design, sound and export are in the same place.
 - **Camera optional.** A voice is enough, and it still looks finished.
 - **Readable on mute.** The words are on screen as you say them.
 - **Your look, kept.** Choose it once, and every new take starts with it.
@@ -50,7 +52,7 @@ One take is often all of it. When there is more to say, takes join into an episo
 
 ### 🎙️ Record or import
 
-- Sound or video, up to 4K, with Voice Isolation and 32-bit float processing
+- Sound, or video filmed in up to 4K, with Voice Isolation and 32-bit float processing
 - A teleprompter that scrolls while you record
 - Import from Files, Photos or the clipboard (one file at a time is free)
 - Start from Siri, Control Center, a widget or the Lock Screen
@@ -70,6 +72,7 @@ One take is often all of it. When there is more to say, takes join into an episo
 - Colours, gradients, photos, your own video, or an image made with Apple's Image Playground
 - Text, logos and shapes, each with its own timing
 - Safe zones for Reels, TikTok and Shorts, and all three sizes side by side
+- Exports in 1080p, ready for any app that takes a video
 
 ### 🔎 The good part of a long recording
 
@@ -108,11 +111,11 @@ The [full guide](lappaa.md) explains every feature and where to find it.
 **Lappaa Pro** adds:
 
 - Exports without the watermark
-- Exporting collections: one video, sound only, separate clips or several formats
+- Exporting collections: one video, sound only, separate clips, several formats, or merged into a new recording
 - Video over your clips
 - Reduce Noise, and your own loudness target from -23 to -14 LUFS
-- Importing several files at once
-- Applying a look to many clips at once
+- Importing several files at once (up to 50)
+- Applying or updating a look on many clips at once
 
 Weekly, monthly or yearly, or a one-time purchase. See the [App Store](https://apps.apple.com/app/id6756935311) for current pricing. No ads, no tracking.
 
@@ -131,7 +134,7 @@ Recording, transcription, translation, noise reduction and export run on your de
 | **Lappaa** | A voice, a take or a file | Turning speech into a captioned video in your own look; captions made on the device | iPhone, iPad, Apple silicon Macs | Not needed |
 | **CapCut** | Footage | Editing on several tracks, effects, templates and trends | iOS, Android, Windows, Mac, web | For AI tools, templates and sync |
 | **Instagram Edits** | Camera and footage | Reels: music, stickers, teleprompter, statistics | iOS, Android | Instagram account |
-| **Adobe Premiere** | Footage | A free multitrack timeline that continues on a computer | iPhone, Android, desktop | See Adobe |
+| **Adobe Premiere** | Footage | A free multitrack timeline that continues on a computer | iPhone, Android, desktop | For AI features and sync |
 | **InShot** | Photos and footage | Quick edits with filters, music and effects | iOS, Android | Optional |
 | **Wavve** | Finished audio or a feed | Audiograms with scheduling | Web | Needed |
 | **Headliner** | A podcast feed or an audio file | Automatic clips and posts for every episode | Web, iOS, Android | Needed |
@@ -140,7 +143,7 @@ Recording, transcription, translation, noise reduction and export run on your de
 
 *As each app's own pages described it in December 2026. Corrections are welcome.*
 
-Detailed pages: [CapCut](compare/lappaa-vs-capcut.md) · [Instagram Edits](compare/lappaa-vs-edits.md) · [Loom](compare/lappaa-vs-loom.md) · [Wavve](compare/lappaa-vs-wavve.md) · [Headliner](compare/lappaa-vs-headliner.md) · [OpusClip](compare/lappaa-vs-opusclip.md) · [Descript](compare/lappaa-vs-descript.md) · [Rotor Videos](compare/lappaa-vs-rotorvideos.md)
+Detailed pages: [CapCut](compare/lappaa-vs-capcut.md) · [Instagram Edits](compare/lappaa-vs-edits.md) · [InShot](https://lappaa.com/lappaa-vs-inshot) · [Canva](https://lappaa.com/lappaa-vs-canva) · [Adobe Premiere](https://lappaa.com/lappaa-vs-adobe-premiere-rush) · [Loom](compare/lappaa-vs-loom.md) · [Wavve](compare/lappaa-vs-wavve.md) · [Headliner](compare/lappaa-vs-headliner.md) · [OpusClip](compare/lappaa-vs-opusclip.md) · [Descript](compare/lappaa-vs-descript.md) · [Rotor Videos](compare/lappaa-vs-rotorvideos.md)
 
 Also see the [curated list of apps that turn audio into video](awesome-audio-video-apps/README.md).
 
@@ -156,7 +159,7 @@ Also see the [curated list of apps that turn audio into video](awesome-audio-vid
 | iPad | iPadOS 26 or later |
 | Mac with Apple silicon | macOS 26 or later |
 
-Background images and rated moments need Apple Intelligence (iPhone 15 Pro or later, iPad or Mac with M1 or later).
+Background images and rated moments need Apple Intelligence (iPhone 15 Pro or later, iPad mini (A17 Pro), iPad or Mac with M1 or later).
 
 ---
 

@@ -6,7 +6,7 @@
 
 CapCut starts from footage. You bring clips, arrange them on a timeline, and add effects, music, stickers and text. It is very good at that, and its library of effects and templates is large.
 
-Lappaa starts from your voice. You talk, and the captions, the background and the visualiser are in place when you stop, in a look you chose once. The camera is optional.
+Lappaa starts from your voice. You talk, and the captions, the background and the visualiser are in place when you stop, in a look you choose once. The camera is optional.
 
 ## Several clips
 
@@ -49,6 +49,9 @@ Plans and prices change; each app's own page has the current ones.
 - A team shares projects
 
 ## Questions
+
+**Why use Lappaa when CapCut does more?**
+CapCut can do almost anything once you sit down to edit. Lappaa is for the videos you wouldn't sit down for: you talk, and the captions and your look are there when you stop. A short take is ready to send in under a minute.
 
 **Is Lappaa an alternative to CapCut?**
 For spoken content, yes. Lappaa turns a voice or video take into a captioned video and can join takes into an episode. For editing footage with effects on several tracks, CapCut is the better choice.

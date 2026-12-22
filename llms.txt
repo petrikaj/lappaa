@@ -3,7 +3,7 @@
 > Lappaa is an app for iPhone, iPad and Apple silicon Macs that turns a voice
 > or video recording into a video with captions. Record or import, and the
 > captions, a background and a visualiser that moves with the voice are in
-> place, in a look chosen once. Trim the ends and send it.
+> place, in a look you choose once. Trim the ends and send it.
 
 Current version: 1.27 (December 2026). Needs iOS 26 or iPadOS 26.
 App Store name: Lappaa: Audio & Video Editor.
@@ -22,7 +22,7 @@ App Store name: Lappaa: Audio & Video Editor.
 ## Free and Lappaa Pro
 
 - **Free:** recording, importing one file at a time, every caption style, translation, looks, visualisers, Suggested Moments, backup, and exporting single clips with a small watermark. Building and playing collections.
-- **Lappaa Pro** (subscription or one-time purchase): no watermark, exporting collections, video over a clip, Reduce Noise, a loudness target from -23 to -14 LUFS, importing several files at once, a look on many clips at once.
+- **Lappaa Pro** (subscription or one-time purchase): no watermark, exporting collections, video over a clip, Reduce Noise, a loudness target from -23 to -14 LUFS, importing several files at once, applying or updating a look on many clips at once.
 - Prices: see the App Store.
 
 ## What it is not

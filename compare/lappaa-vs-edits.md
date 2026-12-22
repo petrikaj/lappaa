@@ -23,7 +23,7 @@ Lappaa has no home platform. The same take goes to WhatsApp, LinkedIn, YouTube o
 | **Several clips** | Clips joined in order, with transitions, music and chapters (export with Pro); no multitrack timeline | Full timeline with overlays |
 | **Captions** | Made on your device: sentences, groups of words or word by word; translation | Automatic, with styles and a second language |
 | **Teleprompter** | Yes, for sound and video | Yes |
-| **Reusable style** | Eight ready-made looks and your own, on every new recording | Templates for single projects |
+| **Reusable style** | Eight ready-made looks and your own; the one you choose is already on every new recording | Templates you can reuse and share, with overlays and locked clips |
 | **Loudness** | Levelled for speech; your own target from −23 to −14 LUFS (Pro) | Audio enhancement |
 | **Account** | Not needed | Instagram account |
 | **Price** | Free with a small watermark; Pro as a subscription or a one-time purchase | Free, no watermark |
@@ -50,6 +50,9 @@ Plans and prices change; each app's own page has the current ones.
 - You use Android
 
 ## Questions
+
+**Why use Lappaa when Edits is free?**
+They do different work. Edits is an editor: it is at its best when you have footage to cut. In Lappaa you talk, and the video is there when you stop, with captions and your own look. It goes to LinkedIn, WhatsApp or a client as easily as to Instagram, and there is no account to sign in to.
 
 **Does Edits need an Instagram account?**
 Yes, you sign in with one. Lappaa has no account.

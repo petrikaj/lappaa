@@ -52,7 +52,7 @@ Whether you want to share a beat on Instagram, make clips from a podcast or send
 
 ### What Makes Each iOS App Different?
 
-- **Lappaa** — Starts from a voice. A sound recording, a video take or an imported file becomes a captioned video with a visualiser, in a look you chose once. Transcription and export run on the device, without an account.
+- **Lappaa** — Starts from a voice. A sound recording, a video take or an imported file becomes a captioned video with a visualiser, in a look you choose once. Transcription and export run on the device, without an account.
 - **CapCut** — Starts from footage. Cut, caption and style clips on a full timeline, with a huge effects library and deep TikTok integration.
 - **Instagram Edits** — Starts from Instagram. A free editor for Reels, with its music, stickers and statistics. Signs in with an Instagram account.
 - **Adobe Premiere** — A free multitrack editor on the phone, with projects that can continue in Premiere on a computer.

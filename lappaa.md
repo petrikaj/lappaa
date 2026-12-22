@@ -8,7 +8,7 @@
 
 ## Product Overview
 
-Lappaa turns something you say into a video people can watch with the sound off. Record your voice, film yourself or import a file. Lappaa adds the captions, a background and a visualiser that moves with your voice, in a look you chose once. Trim the ends and send it.
+Lappaa turns something you say into a video people can watch with the sound off. Record your voice, film yourself or import a file. Lappaa adds the captions, a background and a visualiser that moves with your voice, in a look you choose once. Trim the ends and send it.
 
 **Primary Tagline:** Your voice, made visible.
 **App Store Name:** Lappaa: Audio & Video Editor
@@ -71,7 +71,7 @@ Most video apps start from footage, or generate it for you. Lappaa starts from y
 **Lappaa Pro (in-app purchase; see the App Store for current pricing):**
 
 - Exports without the watermark
-- Exporting collections: one video, sound only, separate clips, several formats, or merged into a new recording
+- Exporting collections: one video, sound only, separate clips, several formats, or merged into a new recording. This includes the **Export Collection** shortcut
 - Video over your clips
 - Reduce Noise
 - Your own loudness target, from -23 to -14 LUFS
@@ -148,7 +148,7 @@ Both are also in **Settings › Recording**.
 - **Siri:** "Start recording in Lappaa"
 - **Control Center:** Add the Lappaa control
 - **Widgets:** One on the Home Screen, one on the Lock Screen
-- **Shortcuts app:** Start Recording, Record Next Clip and Export Collection
+- **Shortcuts app:** Start Recording, Record Next Clip and Export Collection (Pro)
 
 While you record, the Lock Screen and the Dynamic Island show it.
 
@@ -170,7 +170,9 @@ While you record, the Lock Screen and the Dynamic Island show it.
 
 **Formats:** M4A, MP3, WAV, AIFF, MP4 and MOV, and whatever else iOS can play. HDR video is converted to SDR, so its colours look the same everywhere.
 
-**Several files at once (Pro):** Choose up to 50 files. Each can have its own treatment, and they can go straight into a collection.
+**Several files at once (Pro):** Choose up to 50 files. Each can have its own treatment.
+
+**Into a collection:** **Import Files…** in a collection adds a file as its next clip. One file at a time is free; several at once is part of Lappaa Pro.
 
 ### Reduce Noise (Pro)
 
@@ -211,7 +213,7 @@ Drag the captions to move them and pinch to resize. A double-tap puts them back.
 
 ### Editing the Text
 
-Tap the captions and choose **Edit Text**, or touch and hold them. In the caption editor you can:
+Tap the captions and choose **Edit text**, or touch and hold them. In the caption editor you can:
 
 - Correct the text of any caption
 - **Find** and **Replace All** through the whole transcript
@@ -237,7 +239,7 @@ From the editor's menu:
 
 ### More Languages: the Downloadable Speech Model
 
-An optional speech model covers 25 European languages, Finnish among them. It is about 480 or 640 MB, depending on the device, and needs a device with about 6 GB of memory or more. After the download it works offline.
+An optional speech model covers 25 European languages, Finnish among them. There are two: one of about 480 MB, for devices with 6 GB of memory or more, and a more accurate one of about 640 MB, for devices with 8 GB or more. Lappaa shows the ones your device can run. After the download it works offline.
 
 **Where to Find It:** **Settings › Transcription › On-Device Speech Models**.
 
@@ -270,7 +272,7 @@ Three formats, each with its own layout: **Story (9:16)**, **Square (1:1)** and 
 
 **What It Does:** Makes a background image from your title and transcript. Unique to each clip.
 
-**Requirements:** Apple Intelligence (iPhone 15 Pro or later, or an iPad or Mac with M1 or later).
+**Requirements:** Apple Intelligence (iPhone 15 Pro or later, iPad mini (A17 Pro), or an iPad or Mac with M1 or later).
 
 **How to Use:** Tap the image button in the background tools. **Open in Image Playground** lets you steer the picture yourself, and **Remix Current Background** starts from the one you have.
 
@@ -291,7 +293,7 @@ A clip has a title and a subtitle. Touch and hold one to type.
 33 styles that move with the sound, in five groups:
 
 - **Bars & Lines, Waves, Shapes:** Bars, Wave, Scrolling Wave, Spectrum, Line, Dots, Pulse Circle, Orbit, Ripple, Helix, Mountain Layers, Radial Bars, Radial Spikes, CRT Trace, Retro Stack, Vector Round, Vector Square, Neon
-- **Characters:** Thirteen walkers and dancers, among them Cat, Orange Cat, Dog, Fox, Dino, Frog, Stickman and Dancing Mouse
+- **Characters:** Thirteen walkers and dancers, among them Cat, Orange cat, Dog, Fox, Dino, Frog, Stickman and Dancing Mouse
 - **Progress:** Iconic Tortoise and Iconic Fish, which cross the picture as the clip plays
 
 Tap the visualiser to choose the style, its two colours, its size and **Mirror** or **Progress**.
@@ -470,7 +472,7 @@ An interrupted export continues where it stopped, and the next export makes agai
 **Good to Know:**
 
 - Exports can go on while you use other apps, and a notification says when the video is ready. An export with video or transitions may go slower or wait until Lappaa is open; **Settings › Export Settings** decides which.
-- Finished videos stay in **Library › Exports**, so you can share them again. By default they are removed 48 hours after sharing, or after 7 days if you never shared them. **Keep** protects one for good.
+- Finished videos stay in **Library › Exports**, so you can share them again. By default they are removed 48 hours after sharing, or after 7 days if you never shared them. The oldest also go when finished videos take more than 2 GB, or a tenth of the free space when that is less. Both rules are in **Settings › Manage Storage**, and **Keep** protects a video for good.
 - **Save to Photos** in Settings also puts every finished video in Photos.
 - The free version adds a small watermark, as the app icon or a line of text.
 
@@ -566,7 +568,7 @@ Restoring adds what is missing. It never replaces or deletes anything you have. 
 | Lappaa | iOS 26 or iPadOS 26, or an Apple silicon Mac with macOS 26 |
 | Automatic captions | Any supported device except iPhone 11, iPhone 11 Pro and iPhone SE (2nd generation) |
 | The downloadable speech model | A device with about 6 GB of memory (8 GB for the larger model) |
-| Background images, and ratings in Suggested Moments | Apple Intelligence: iPhone 15 Pro or later, or an iPad or Mac with M1 or later |
+| Background images, and ratings in Suggested Moments | Apple Intelligence: iPhone 15 Pro or later, iPad mini (A17 Pro), or an iPad or Mac with M1 or later |
 | Translated captions | A language pair that Apple's Translation supports |
 
 The app is in English. Captions work in the languages above.
@@ -653,7 +655,7 @@ The transcript has no exact word times. Choose **Get Word Timing**. Translated c
 
 #### "I can't make a background image"
 
-It needs Apple Intelligence (iPhone 15 Pro or later, or an iPad or Mac with M1 or later). On iOS 27, turn on **Settings › Image Generation › Generate Background Images** first. Photos, colours and gradients work on every device.
+It needs Apple Intelligence (iPhone 15 Pro or later, iPad mini (A17 Pro), or an iPad or Mac with M1 or later). On iOS 27, turn on **Settings › Image Generation › Generate Background Images** first. Photos, colours and gradients work on every device.
 
 ### Exporting
 

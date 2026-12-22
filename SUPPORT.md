@@ -1,13 +1,13 @@
 # Support — Lappaa
 
-Short answers to the most common questions, for version 1.27. The [full guide](lappaa.md) covers every feature and has a longer troubleshooting section. If something is missing, [open an issue](https://github.com/petrikaj/lappaa/issues) or write to support at lappaa.com.
+Short answers to the most common questions, for version 1.27. The [full guide](lappaa.md) covers every feature and has a longer troubleshooting section. If something is missing, write to support at lappaa.com.
 
 ---
 
 ## Basics
 
 ### What is Lappaa?
-An app for iPhone, iPad and Apple silicon Macs that turns a voice or video recording into a video with captions. You record or import, Lappaa adds the captions, a background and a visualiser in the look you chose, and you export a video for any app.
+An app for iPhone, iPad and Apple silicon Macs that turns a voice or video recording into a video with captions. You record or import, Lappaa adds the captions, a background and a visualiser in the look you choose, and you export a video for any app.
 
 ### Do I need an account?
 No. There is no sign-in and no email address to give.
@@ -57,7 +57,7 @@ Check the language on the recording screen: **Off** records without captions. To
 Tap the captions, open **Show** and choose **Word by Word**. It is free.
 
 ### How do I correct a word?
-Tap the captions and choose **Edit Text**. **Find** and **Replace All** fix a name everywhere.
+Tap the captions and choose **Edit text**. **Find** and **Replace All** fix a name everywhere.
 
 ### Can I translate the captions?
 Yes. Tap the captions, open **Translate** and choose a language.
@@ -67,7 +67,7 @@ Yes. Tap the captions, open **Translate** and choose a language.
 ## Backgrounds
 
 ### Why can't I make a background image?
-It needs Apple Intelligence: iPhone 15 Pro or later, or an iPad or Mac with M1 or later. On iOS 27, turn on **Settings › Image Generation › Generate Background Images** first.
+It needs Apple Intelligence: iPhone 15 Pro or later, iPad mini (A17 Pro), or an iPad or Mac with M1 or later. On iOS 27, turn on **Settings › Image Generation › Generate Background Images** first.
 
 ### What can I use on other devices?
 A photo, your own video, a colour or a gradient.
@@ -90,7 +90,7 @@ Yes. A collection has places for an intro and an outro, and **Background Music**
 In any app that takes a video. The share sheet opens when the export is ready.
 
 ### Where is the video I exported?
-In **Library › Exports**. By default it is kept there for 48 hours after you share it.
+In **Library › Exports**. By default it stays there for 48 hours after you share it, or for 7 days if you don't. The oldest also go when finished videos take more than 2 GB, or a tenth of the free space when that is less. **Keep** protects one for good.
 
 ### Can I use other apps while it exports?
 Yes. A notification says when the video is ready. An export with video or transitions may wait until Lappaa is open.
@@ -116,7 +116,7 @@ Recordings you delete stay in **Recently Deleted** for 30 days, or as long as yo
 ## Lappaa Pro
 
 ### What does Pro add?
-Exports without the watermark, exporting collections, video over your clips, Reduce Noise, your own loudness target, importing several files at once, and applying a look to many clips.
+Exports without the watermark, exporting collections, video over your clips, Reduce Noise, your own loudness target, importing several files at once, and applying or updating a look on many clips at once.
 
 ### How do I restore my purchase?
 **Settings › Upgrade › Restore Purchases**. The purchase belongs to your Apple Account.
@@ -128,7 +128,7 @@ iPhone **Settings › your name › Subscriptions › Lappaa**. When it ends, no
 
 ## Contact
 
-Found a bug or have an idea? [Open an issue](https://github.com/petrikaj/lappaa/issues) or write to support at lappaa.com. Lappaa is made by an independent European developer, and every message is read.
+Found a bug or have an idea? Write to support at lappaa.com. Lappaa is made by an independent European developer, and every message is read.
 
 ---
 
