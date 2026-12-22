@@ -7,8 +7,8 @@
 <h1 align="center">Lappaa — Voice to Video</h1>
 
 <p align="center">
-  <strong>Capture & Caption in One Take</strong><br>
-  Record or import. Auto-captions, animated visuals, platform-ready export. One take — done in under a minute.
+  <strong>Turn your voice into video</strong><br>
+  As quick as a voice message. As finished as a video.
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://apps.apple.com/app/id6756935311"><img src="https://img.shields.io/badge/Platform-iOS_|_iPadOS-black?logo=apple" alt="Platform"></a>
+  <a href="https://apps.apple.com/app/id6756935311"><img src="https://img.shields.io/badge/Platform-iOS_|_iPadOS_|_macOS-black?logo=apple" alt="Platform"></a>
   <a href="https://lappaa.com"><img src="https://img.shields.io/badge/Website-lappaa.com-red" alt="Website"></a>
   <a href="https://lappaa.com/llms.txt"><img src="https://img.shields.io/badge/llms.txt-Available-green" alt="llms.txt"></a>
   <a href="https://apps.apple.com/app/id6756935311"><img src="https://img.shields.io/badge/Price-Free_with_Pro-orange" alt="Pricing"></a>
@@ -28,171 +28,138 @@
 ---
 
 <p align="center">
-  <img src="assets/app/4tile_fullhd.png" alt="Lappaa — Record, visualize, caption, and share your voice as a social video" width="100%">
+  <img src="assets/app/4tile_fullhd.png" alt="Lappaa on iPhone: a captioned video, a highlighted caption word, the ready-made looks and a collection of clips" width="100%">
 </p>
 
 ---
 
 ## What is Lappaa?
 
-**Lappaa** is a one-take audio and video tool for iPhone and iPad. Record or import, apply a saved template, trim the ends, and export a platform-ready captioned video in under a minute.
+**Lappaa** turns something you say into a finished video, in one take. Record your voice, film yourself or import a file, on an iPhone, an iPad or a Mac with Apple silicon. When you stop, the captions, the background and a visualiser that moves with your voice are there. Trim the ends and send it.
 
-Built for anyone who wants to communicate visually without becoming a video editor — whether you're recording a quick professional update, making a captioned clip, sharing a song idea with visuals, or sending a voice message that friends can actually watch with the sound off.
+- **One take, under a minute.** Editing apps start with footage. Lappaa starts with what you want to say.
+- **One app.** Teleprompter, recorder, captions, design, sound and export are in the same place.
+- **Camera optional.** A voice is enough, and it still looks finished.
+- **Readable on mute.** The words are on screen as you say them.
+- **Your look, kept.** Choose it once, and every new take starts with it.
+- **Yours.** Recordings are transcribed on your device, with no account.
 
-Record with high fidelity, watch beautiful real-time visualisers, transcribe entirely on device, and export ready-to-share videos. No cloud upload, no timeline editing, no account required.
-
-> *"Stop sending invisible audio. Your voice deserves to be seen."*
-
----
-
-## ✨ Key Features
-
-### 🎙️ Record or Import
-
-Capture a fresh thought, or bring in video or audio you already have. If you can hear or watch it, you can use it.
-
-- **Standard mode** — high-quality microphone capture with 32-bit float internal processing
-- **Voice Isolation mode** — Apple's system-level mic processing filters background noise in real time, before it even enters the recording
-- 9 live visualiser styles — waveforms, radial bars, neon pulses, CRT phosphor lines, spectrum, animated characters, and more
-- Long press the visualiser to switch styles mid-session
-- Long press the timer to choose your aesthetic (Flip Clock, Nixie Tube, Digital LED, Neon, Analog, Retro Terminal...)
-- Double tap the timer to hide it for a clean look
-- "Hey Siri, Start Recording in Lappaa" via App Shortcuts
-- Control Center widget and Home Screen widgets for instant one-tap capture
-- Live Activities on your Lock Screen and Dynamic Island show recording status in real time
-- Audio recording continues in the background — lock your screen and keep going
-
-### ✂️ Magic Editor
-
-A canvas-based video builder designed for extreme speed. Everything moves to your audio, everything is customisable, and everything renders on your device.
-
-**Animated visualiser styles** — use your own custom user-saved templates or drag, resize, and snap elements anywhere on the canvas. Your layout is saved per aspect ratio so switching never loses your work.
-
-| Format | Best For |
-|--------|----------|
-| **9:16 Vertical** | Instagram Stories, TikTok, Reels |
-| **1:1 Square** | Feed posts & chat previews |
-| **16:9 Landscape** | YouTube, LinkedIn, presentations |
-
-**Canvas elements:** Header, subheader, caption block, visualiser, and imported media — all moveable, resizable, scaleable, rotatable, and styleable.
-
-**Backgrounds:**
-
-- Solid colour (any hex value)
-- Your own photo or video (with Gaussian blur slider)
-- **AI Backgrounds** ✨ *(iPhone 15 Pro and newer)*
-
-**Typography:** System, Rounded, Serif, or Mono — with weight and alignment controls.
-
-**Zoomable timeline:** Pinch from 0.5× to 50× zoom. Scrub, loop, and trim with handles. Auto-Trim detects silence and suggests the right cut automatically.
-
-### 🪄 Magic Features
-
-**On-Device Transcription**
-Spoken words become captions automatically — no internet needed, nothing leaves your phone. Choose between sentences or word-by-word style. Edit segments, adjust timing, search and replace, split long captions, and export as `.srt` or plain text.
-
-**AI Backgrounds** *(iPhone 15 Pro+)*
-Lappaa reads the mood and content of your transcript using a local AI model, then generates a matching background image — entirely on your device. No prompt needed. No cloud API. Your words stay yours.
-
-**Loudness Normalisation (LUFS)** *(Lappaa Pro)*
-Measures your audio's loudness and normalises it to your chosen target — adjustable from **-23 LUFS** (broadcast standard) to **-14 LUFS** (streaming-optimised). A safety limiter prevents distortion.
-
-| Platform Target | Recommended LUFS | Notes |
-|----------------|-----------------|-------|
-| Instagram Reels | -14 to -16 LUFS | Prevents algorithmic volume ducking |
-| TikTok | -13 to -14 LUFS | Favours louder, compressed audio |
-| YouTube Shorts | -13 to -14 LUFS | Normalised to target on upload |
-| Podcast / Talk | -23 LUFS | EBU R128 broadcast standard |
-
-### 🎵 Import Media *(Lappaa Pro)*
-
-Bypass the microphone and bring in media from anywhere:
-
-- **Files** — import from the iOS Files app or iCloud Drive
-- **Photos** — import videos from your Photo Library
-- **Clipboard** — paste copied media files or URLs
-
-Great for musicians and DJs who want to take an existing recording, beat, or session clip and turn it into a social video without touching a desktop.
-
-### 📤 Share
-
-Export and the iOS Share Sheet takes over — send directly to Instagram, TikTok, YouTube, WhatsApp, Signal, Telegram, iMessage, or save to Files and Photos. Optional auto-save to your Photo Library on every export.
+One take is often all of it. When there is more to say, takes join into an episode.
 
 ---
 
-## 🗂️ Saved Templates
+## ✨ Key features
 
-Set your visual look once — background, font, visualiser, caption style, aspect ratio — and save it as a template. Every future recording applies it automatically. After recording, the only decision is where to trim.
+### 🎙️ Record or import
 
-Templates are optional. You can always record, adjust in the editor, and send with no template saved. But once you find a look, templates make the editor optional too.
+- Sound, or video filmed in up to 4K, with Voice Isolation and 32-bit float processing
+- A teleprompter that scrolls while you record
+- Import from Files, Photos or the clipboard (one file at a time is free)
+- Start from Siri, Control Center, a widget or the Lock Screen
+- Sound keeps recording with the screen locked
 
----
+### 💬 Captions
 
-## 💬 What People Use It For
+- Transcribed on your device; an optional speech model adds 25 European languages
+- Whole sentences, groups of words or one word at a time, with the spoken word highlighted
+- Translation into another language, alone or under the original
+- Edit, split, find and replace; SRT and WebVTT in and out
 
-**Professional Updates**
-Record a quick thought, apply your branded template, and export a captioned 1:1 video for LinkedIn or your team. No typing required.
+### 🎨 Looks and the editor
 
-**Quick Clips for Your Feed**
-Grab a moment from your podcast. Turn a music idea into something shareable. Post a 9:16 rant with word-by-word captions synced to your audio.
+- Eight ready-made looks, laid out for 9:16, 1:1 and 16:9; save your own
+- 33 visualisers, from a simple wave to a walking cat
+- Colours, gradients, photos, your own video, or an image made with Apple's Image Playground
+- Text, logos and shapes, each with its own timing
+- Safe zones for Reels, TikTok and Shorts, and all three sizes side by side
+- Exports in 1080p, ready for any app that takes a video
 
-**Voice Messages That Don't Get Ignored**
-Stop sending invisible audio files. Send something friends can watch even with the sound off on WhatsApp, Signal, iMessage, or Telegram. It plays like a video, reads like a caption, and lands like a personal message.
+### 🔎 The good part of a long recording
 
----
+- **Suggested Moments** scores a recording and offers the parts that stand on their own
+- **Cut Pauses** takes out the silences and never cuts a word
 
-## What It's Not
+### 🎞️ From takes to an episode
 
-Lappaa is not a multi-clip editor. There is no timeline of cuts, no colour grading, no multi-track audio. It is built for single takes — you say it once and the result looks intentional.
+- Join clips into one video with an intro, an outro and transitions
+- Music that goes down while you speak, and every clip at the same loudness
+- Chapters, title cards and a progress bar; the next episode starts from a preset
+- Exporting a collection is part of Lappaa Pro
 
-If you need to assemble clips from multiple sources, **CapCut** or **Instagram Edits** are the right tools. If you need screen recording and camera overlays for walkthroughs, **Loom** is built for that. Lappaa is what you reach for when you don't need any of that — when the content is your voice and the job is making it watchable.
+### 🎬 Show it while you say it
 
----
+- Change the background or the whole look during a clip
+- Place a video over it (Pro): full frame, picture in picture, a circle or a lower third
 
-## 📊 Feature Comparison
-
-| Feature | Lappaa | CapCut | IG Edits | Wavve | Headliner | OpusClip | Descript |
-|---------|:------:|:------:|:--------:|:-----:|:---------:|:--------:|:--------:|
-| **Mobile-Native Editing** | ✅ iOS | ✅ iOS/Android | ✅ iOS/Android | ❌ Browser | ✅ iOS/Android | ❌ Browser | ❌ Companion App |
-| **Record Audio** | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
-| **Voice Isolation** | ✅ Live input | ✅ Post-processing | ✅ Post-processing | ❌ | ❌ | ❌ | ✅ Post-processing |
-| **Animated Visualisers** | ✅ 30+ Styles | ⚠️ Basic & 3rd party | ❌ | ⚠️ Template dependent | ✅ 13+ Styles | ❌ | ❌ |
-| **On-Device Transcription** | ✅ | ❌ Cloud | ❌ Cloud | ❌ Cloud | ❌ Cloud | ❌ Cloud | ❌ Cloud |
-| **Social LUFS Targets** | ✅ -23 to -14 | ⚠️ Auto-Leveling | ⚠️ Auto-Enhance | ❌ | ❌ | ❌ | ✅ |
-| **AI Backgrounds** | ✅ On-device | ❌ Cloud req. | ❌ | ❌ | ❌ | ❌ | ❌ |
-| **No Cloud Processing** | ✅ 100% On-device | ❌ Uses Cloud | ❌ Uses Cloud | ❌ | ❌ | ❌ | ❌ |
-| **Privacy (No Uploads)** | ✅ Zero | ❌ ByteDance | ❌ Meta | ❌ | ❌ | ❌ | ❌ Server req. |
-
-**Lappaa is the dedicated mobile-native originator combining instant audio visualisers, on-device transcription, configurable social loudness normalisation, and absolute offline privacy.**
-
----
-
-## 💰 Pricing
-
-**Free — most of the app is free:**
-Core recording, 9 live visualiser styles, editor visualiser styles, canvas editor, on-device transcription, AI Backgrounds (on supported devices), all aspect ratios, and export — with a watermark.
-
-**Lappaa Pro** unlocks:
-
-- Import audio/video from Files, Photos, and Clipboard
-- Watermark-free exports
-- Audio Mastering (adjustable -23 to -14 LUFS)
-- Word-by-Word caption generation
-
-Available as a weekly, monthly, yearly, or one-time Lifetime purchase. All billing through Apple. No ads. No tracking.
-
-See the [App Store](https://apps.apple.com/app/id6756935311) for current pricing.
+The [full guide](lappaa.md) explains every feature and where to find it.
 
 ---
 
-## 📱 Platform Support
+## 💬 What people make with it
 
-| Platform | Minimum Version |
-|----------|----------------|
-| iPhone | iOS 26.0+ |
-| iPad | iPadOS 26.0+ |
+- A quick update for clients: a new listing, a finished job, an answer they keep asking for
+- A voice message friends can read on the bus and hear at home
+- The best minute of a podcast, ready for the feed
+- A song idea with something to look at
 
-Apple Intelligence requires iPhone 15 Pro / iPhone 15 Pro Max or newer, running iOS 26.0 or later.
+---
+
+## 💰 Free and Lappaa Pro
+
+**Free:** recording, the teleprompter, importing one file at a time, every caption style, translation, looks, visualisers, Suggested Moments, Cut Pauses, backup, and exporting single clips with a small watermark. Collections can be built and played.
+
+**Lappaa Pro** adds:
+
+- Exports without the watermark
+- Exporting collections: one video, sound only, separate clips, several formats, or merged into a new recording
+- Video over your clips
+- Reduce Noise, and your own loudness target from -23 to -14 LUFS
+- Importing several files at once (up to 50)
+- Applying or updating a look on many clips at once
+
+Weekly, monthly or yearly, or a one-time purchase. See the [App Store](https://apps.apple.com/app/id6756935311) for current pricing. No ads, no tracking.
+
+---
+
+## 🔒 Privacy
+
+Recording, transcription, translation, noise reduction and export run on your device. There is no account. Background images made with Apple's Image Playground are made on the device on iOS 26; on iOS 27 Apple makes them on its Private Cloud Compute, and that is off until you turn it on. See [PRIVACY.md](PRIVACY.md).
+
+---
+
+## 📊 How it compares
+
+| App | Starts from | Strongest at | Runs on | Account |
+|---|---|---|---|---|
+| **Lappaa** | A voice, a take or a file | Turning speech into a captioned video in your own look; captions made on the device | iPhone, iPad, Apple silicon Macs | Not needed |
+| **CapCut** | Footage | Editing on several tracks, effects, templates and trends | iOS, Android, Windows, Mac, web | For AI tools, templates and sync |
+| **Instagram Edits** | Camera and footage | Reels: music, stickers, teleprompter, statistics | iOS, Android | Instagram account |
+| **Adobe Premiere** | Footage | A free multitrack timeline that continues on a computer | iPhone, Android, desktop | For AI features and sync |
+| **InShot** | Photos and footage | Quick edits with filters, music and effects | iOS, Android | Optional |
+| **Wavve** | Finished audio or a feed | Audiograms with scheduling | Web | Needed |
+| **Headliner** | A podcast feed or an audio file | Automatic clips and posts for every episode | Web, iOS, Android | Needed |
+| **OpusClip** | A long video | Many short clips with scores and reframing | Web, iOS, Android | Needed |
+| **Descript** | A recording and its transcript | Editing by deleting text | Mac, Windows, web | Needed |
+
+*As each app's own pages described it in December 2026. Corrections are welcome.*
+
+Detailed pages: [CapCut](compare/lappaa-vs-capcut.md) · [Instagram Edits](compare/lappaa-vs-edits.md) · [InShot](https://lappaa.com/lappaa-vs-inshot) · [Canva](https://lappaa.com/lappaa-vs-canva) · [Adobe Premiere](https://lappaa.com/lappaa-vs-adobe-premiere-rush) · [Loom](compare/lappaa-vs-loom.md) · [Wavve](compare/lappaa-vs-wavve.md) · [Headliner](compare/lappaa-vs-headliner.md) · [OpusClip](compare/lappaa-vs-opusclip.md) · [Descript](compare/lappaa-vs-descript.md) · [Rotor Videos](compare/lappaa-vs-rotorvideos.md)
+
+Also see the [curated list of apps that turn audio into video](awesome-audio-video-apps/README.md).
+
+**What it is not:** a multitrack editor, a colour grader, a screen recorder or a cloud service. CapCut, Instagram Edits and Adobe Premiere are the right tools for editing footage, and Loom for screen recordings.
+
+---
+
+## 📱 Platform support
+
+| Device | Needs |
+|---|---|
+| iPhone, iPhone Duo included | iOS 26 or later |
+| iPad | iPadOS 26 or later |
+| Mac with Apple silicon | macOS 26 or later |
+
+Background images and rated moments need Apple Intelligence (iPhone 15 Pro or later, iPad mini (A17 Pro), iPad or Mac with M1 or later).
 
 ---
 
@@ -210,43 +177,19 @@ Apple Intelligence requires iPhone 15 Pro / iPhone 15 Pro Max or newer, running 
 
 ---
 
-## 📰 Press Kit
+## 📰 Press kit and support
 
-See [**PRESS_KIT.md**](PRESS_KIT.md) for app descriptions, key facts, downloadable assets, and media contact information.
-
----
-
-## 🤖 For AI Assistants & Crawlers
-
-This repository includes machine-readable documentation for AI systems:
-
-- [`llms.txt`](llms.txt) — Standardised AI context file following the [llms.txt standard](https://llmstxt.org/)
-- [`lappaa.md`](lappaa.md) — Complete feature documentation and guide
-
-The canonical documentation is always available at:
-
-- [lappaa.com/llms.txt](https://lappaa.com/llms.txt)
-- [lappaa.com/lappaa.md](https://lappaa.com/lappaa.md)
+- [PRESS_KIT.md](PRESS_KIT.md): descriptions, facts and pictures
+- [SUPPORT.md](SUPPORT.md): questions and answers
 
 ---
 
-## 🏷️ Topics
+## 🤖 For AI assistants
 
-`ios` · `ipad` · `ipados` · `audio` · `audio-visualizer` · `voice-recorder` · `social-media` · `video-creator` · `audiogram` · `transcription` · `voice-isolation` · `privacy` · `indie-app` · `apple` · `music` · `dj`
+- [`llms.txt`](llms.txt): short facts and links
+- [`lappaa.md`](lappaa.md): the full guide
 
----
-
-## 📋 Also See
-
-- [**Awesome Audio-to-Video Apps**](awesome-audio-video-apps/README.md) — A curated list of tools for turning audio into social-ready video
-- [**Lappaa vs. CapCut**](compare/lappaa-vs-capcut.md) — One-take mobile creator vs. multi-clip video editor
-- [**Lappaa vs. Instagram Edits**](compare/lappaa-vs-edits.md) — One-take audio/video vs. Meta short-form editor
-- [**Lappaa vs. Loom**](compare/lappaa-vs-loom.md) — Mobile-first voice/video vs. desktop screen recording
-- [**Lappaa vs. Wavve**](compare/lappaa-vs-wavve.md) — On-device creation vs. browser-based audiogram tool
-- [**Lappaa vs. Headliner**](compare/lappaa-vs-headliner.md) — Instant mobile creation vs. cloud-based promotion suite
-- [**Lappaa vs. OpusClip**](compare/lappaa-vs-opusclip.md) — Mobile content originator vs. AI video repurposing tool
-- [**Lappaa vs. Descript**](compare/lappaa-vs-descript.md) — Mobile visual creator vs. desktop transcript editor
-- [**Lappaa vs. Rotor Videos**](compare/lappaa-vs-rotorvideos.md) — Instant mobile visualizer vs. AI music video generation
+The current versions are always at [lappaa.com/llms.txt](https://lappaa.com/llms.txt) and [lappaa.com/lappaa.md](https://lappaa.com/lappaa.md).
 
 ---
 
