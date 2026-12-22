@@ -1,83 +1,53 @@
-# Lappaa vs. OpusClip — Detailed Comparison
+# Lappaa vs. OpusClip
 
-> OpusClip utilizes AI to extract the most engaging 60-second moments from lengthy horizontal videos. Lappaa generates a social video from scratch originating from raw voice, video, or audio. They solve different problems and can serve as the perfect combo.
+> OpusClip cuts long videos into many short ones with AI. Lappaa makes a captioned video from something you say, and can also find the good parts of a long recording.
 
-## Overview
+## Where each one starts
+
+OpusClip starts from a long video: a webinar, a stream, an interview. It finds the moments, reframes them for a phone, captions them and helps you post them, on the web and in its phone apps.
+
+Lappaa starts from your voice, a take or a file. It records, captions and exports on your device.
+
+## Finding the good part
+
+OpusClip does this at scale: many clips from one video, each with a score, with the speaker kept in the frame.
+
+Lappaa's Suggested Moments offers up to five parts of 15 to 60 seconds, scored on your device for their opening, energy, pauses, pace and a complete thought. You choose one and it becomes the clip.
+
+## Side by side
 
 | | Lappaa | OpusClip |
 |---|---|---|
-| **Price** | Freemium | SaaS Subscription |
-| **Platform** | iOS, iPadOS | Web browser |
-| **Developer** | Petri Kajander (Sunbird OÜ), European indie | OpusClip (USA) |
-| **Focus** | Instant social videos originating from voice, video, or audio | AI extraction of short clips from long videos |
+| **Starts from** | Your voice, your camera or a file you import | A long video |
+| **Recording** | Sound and video, with a teleprompter | Not the focus |
+| **Clips from long recordings** | Suggested Moments: up to five parts, scored on your device | Many clips at once, reframed for you |
+| **Captions** | Made on your device: sentences, groups of words or word by word; translation | Automatic, animated, made online |
+| **Pauses** | Cut Pauses, never a word | Pauses and filler words removed |
+| **Posting** | Through the share sheet | Scheduled and automatic |
+| **Where it runs** | On your device (images with Image Playground on iOS 27 are made by Apple, when you turn it on) | Cloud |
+| **Limits** | None on minutes | Credits, depending on the plan |
+| **Platforms** | iPhone, iPad and Apple silicon Macs | Web, iOS and Android |
+
+Plans and prices change; each app's own page has the current ones.
+
+## Who each one suits
+
+**Lappaa fits when:**
+
+- You make new recordings more often than you cut old ones
+- You work with sound as much as with video
+- You want one good part, chosen by you
+- Recordings should stay on your device
+
+**OpusClip fits when:**
+
+- You have hours of video to turn into clips
+- You want the framing done for you
+- You post many clips a week on a schedule
+- You work with a team in the browser
 
 ---
 
-## Core Difference: Post-Production Scalpel vs. Media Originator
+*Last checked: December 2026. Lappaa is made by an independent developer in Europe.*
 
-**OpusClip** is an automated post-production tool. You submit a large video file (like a 2-hour podcast interview or gaming stream). Its AI engine uses "Virality Scores" and sentiment analysis to identify the best 60 to 90 seconds, reframes the shot, removes filler words, and delivers short videos ready for TikTok.
-
-**Lappaa** is an origination tool. Whether you are recording a new voice/video note, pasting a beat preview from your clipboard, or importing a DJ mix, Lappaa instantly wraps your raw media in your custom user-saved visualizer templates and captions.
-
----
-
-## Single Tool vs. Complementary Workflows
-
-For many creators, these tools work best together.
-
-If a DJ livestreams a massive 3-hour set on YouTube (or a **small business professional** hosts a 1-hour webinar):
-
-1. They utilize **OpusClip** to automatically isolate the 5 best drops or insights from the video stream into vertical shorts.
-2. They realize they didn't speak on camera to introduce the clips, so they open **Lappaa**, record a fast *"Hey guys, here is the recap of last night"* voiceover, let the app apply a neon visualizer and auto-captions, and post it instantly to their Instagram Story to promote the Opus clips. 
-
-Oppositely, if you only have a *master audio recording* from a studio session, OpusClip cannot generate a video for you. For indie musicians, voiceover artists, and producers, **Lappaa** takes that media file, pairs it with an AI background and visualizer, normalizes it to the LUFS standard for streaming algorithms, and hands you a shareable vertical video.
-
----
-
-## Feature Comparison
-
-| Feature | Lappaa | OpusClip |
-|---------|:------:|:--------:|
-| **Record audio/video directly** | ✅ | ❌ |
-| **Extract clips from long-form video** | ❌ | ✅ (Virality Score AI) |
-| **Custom user-saved templates** | ✅ | ❌ |
-| **Dynamic animated captions** | ✅ On-device generation | ✅ Cloud generation |
-| **Filler word removal (Ums/Ahs)** | (manual replace all) | ✅ |
-| **AI Stock B-Roll Generation** | ❌ | ✅ |
-| **Social Audio Normalization (LUFS)** | ✅ | ❌ |
-| **Platform** | Native iOS app | Cloud browser app |
-
----
-
-## Privacy & Quotas
-
-OpusClip runs entirely in the cloud, processing massive video files via its metered AI infrastructure. 
-
-- The *Free Forever* plan provides 60 minutes of video processing per month; however, advanced features like bulk downloads and auto-posting are reserved for paid tiers.
-- Paid tiers offer more processing minutes, XML exports for professional editors, and stock B-roll access.
-
-Lappaa processes everything locally on your device, avoiding heavy server costs. There are absolutely no minute-based quotas or monthly processing caps to hit, no cloud wait times, no AI credits, and zero files ever leave your phone unless you choose to share them. 
-
----
-
-## Who Should Choose Which?
-
-### Choose **Lappaa** if you:
-
-- Are starting entirely from audio/video (a voice/video note, an imported track, a beat) and need to instantly make it visual for social platforms.
-- Need to "unbox" raw media for casual, captioned messaging (Snap-style chat videos) or aesthetic brain dumps.
-- Are an artist or DJ needing your audio tracks normalized (LUFS) for streaming algorithm requirements.
-- Demand zero cloud uploads and instant, on-device processing.
-
-### Choose **OpusClip** if you:
-
-- Already possess long-form video (interviews, recorded sets, webinars) and automatically need short-form highlights extracted.
-- Need AI to calculate which moments have the highest "Virality Score" for social platforms.
-- Require automated removal of silent gaps and filler dialogue words.
-- Need an XML timeline export to finalize edits in Premiere Pro or DaVinci Resolve.
-
----
-
-<p align="center">
-  <a href="https://apps.apple.com/app/id6756935311">Try Lappaa Free</a> · <a href="https://lappaa.com">Learn More</a>
-</p>
+[Lappaa on the App Store](https://apps.apple.com/app/id6756935311) · [lappaa.com](https://lappaa.com) · [Full guide](https://lappaa.com/lappaa.md)

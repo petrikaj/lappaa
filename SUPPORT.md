@@ -1,215 +1,134 @@
 # Support — Lappaa
 
-Questions about Lappaa? Start here. If something's missing, [open an issue](https://github.com/petrikaj/lappaa/issues).
+Short answers to the most common questions, for version 1.27. The [full guide](lappaa.md) covers every feature and has a longer troubleshooting section. If something is missing, [open an issue](https://github.com/petrikaj/lappaa/issues) or write to support at lappaa.com.
 
 ---
 
 ## Basics
 
 ### What is Lappaa?
-Lappaa is an iOS and iPadOS app that turns voice and video recordings into shareable social videos. Record or import media, add animated visualizers and auto-generated captions, pick a background, and export a video ready for Instagram, TikTok, Youtube, WhatsApp, or any messaging app.
+An app for iPhone, iPad and Apple silicon Macs that turns a voice or video recording into a video with captions. You record or import, Lappaa adds the captions, a background and a visualiser in the look you chose, and you export a video for any app.
 
 ### Do I need an account?
-No. Lappaa requires no account, no sign-in, and no email address. Download and start recording.
+No. There is no sign-in and no email address to give.
 
 ### Does it work offline?
-Yes, completely. Recording, transcription, video rendering, and AI background generation all happen on your device. No internet connection is needed after the app is installed.
+Yes: recording, captions, editing and exporting. The first use of a language may need a download. On iOS 27, background images made with Image Playground need a connection, because Apple makes them online.
 
-### Does my audio get uploaded anywhere?
-No. Nothing leaves your device. See [PRIVACY.md](PRIVACY.md).
+### Is my recording uploaded?
+No. See [PRIVACY.md](PRIVACY.md).
+
+### Where are my templates and my history?
+They have clearer names since 1.27: templates are **Looks**, and history is the **Library**. Everything you made comes along.
 
 ---
 
-## Recording
+## Recording and importing
 
 ### How do I start recording?
-Tap the record button. You can also use "Hey Siri, Start Recording in Lappaa" via Siri Shortcuts, or add the Lappaa widget to your Control Center or Home Screen for instant one-tap capture.
-
-### What is Voice Isolation?
-Voice Isolation turns on Apple's system-level microphone processing, which filters background noise and echo in real time before anything is recorded. It's useful for noisy environments like cafés or outdoors. Toggle it in the recorder settings.
-
-Note: Voice Isolation applies to the microphone only. It is not applied when you import existing audio files.
+Tap the record button. You can also say "Start recording in Lappaa" to Siri, or use the Control Center control or a widget.
 
 ### Can I record with the screen off?
-Yes. Audio recording continues in the background when you lock your screen or switch apps. Your Live Activity on the Lock Screen will show recording status.
+Yes, sound keeps recording. The Lock Screen shows that it is on.
 
-### How do I change the visualizer style while recording?
-Long press the visualizer on the recording screen.
+### How do I use the teleprompter?
+Tap **Script** on the recording screen, open **Scripts…** and add your text. It scrolls when you start recording, and is never part of the video.
 
-### How do I change the timer style?
-Long press the timer. To hide the timer entirely, double tap it.
+### How do I import a file?
+Tap **Import** to choose from Files. Touch and hold it for Photos or the clipboard. Importing one file at a time is free.
 
----
+### Which files can I import?
+M4A, MP3, WAV, AIFF, MP4 and MOV, and whatever else iOS can play.
 
-## Magic Editor
+### My song sounds different after importing
+Choose **Keep As Is** when you import it. **Master for Voice** is meant for speech.
 
-### What can I edit?
-The Magic Editor is a canvas where you control:
-- Animated visualizer style
-- Title, subtitle, and caption text
-- Background: solid color, your photo/video, or AI-generated image
-- Aspect ratio: 9:16 (Stories/TikTok), 1:1 (Square), 16:9 (Landscape)
-- Fonts, weights, and text alignment
-- Trim points via the zoomable timeline
-
-### How do I move and resize elements?
-Drag to move. Pinch to resize. Twist media elements to rotate them. Pinch the visualizer outward to snap it to full canvas width. Double tap any element to reset it to its default position and size.
-
-### Will my layout reset when I switch aspect ratios?
-No. Lappaa saves your layout independently for each aspect ratio. Switch to 1:1, adjust, switch back to 9:16 — each configuration is remembered.
-
-### What is Auto-Trim?
-When you open a recording, Lappaa automatically detects silence at the start and end and suggests trim points. This saves you from manually finding where the audio begins and ends.
+### Can I remove background noise?
+While recording, choose Voice Isolation from the microphone button. For a recording that already has noise in it, **Reduce Noise** is part of Lappaa Pro.
 
 ---
 
-## Captions & Transcription
+## Captions
 
-### How does transcription work?
-Lappaa uses Apple's on-device speech recognition. It starts automatically when you open a recording in the editor. Nothing is sent to the internet.
+### There are no captions
+Check the language on the recording screen: **Off** records without captions. Touch and hold the captions button in the editor and choose **Regenerate in…** to transcribe the recording now. On iPhone 11, iPhone 11 Pro and iPhone SE (2nd generation), captions can be imported from an SRT or WebVTT file.
 
-### Can I edit the captions?
-Yes. Tap any segment to edit text, adjust timing, or delete it. Search & Replace works across the whole transcript. Undo/redo is supported.
+### How do I show one word at a time?
+Tap the captions, open **Show** and choose **Word by Word**. It is free.
 
-### Can I import my own subtitles?
-Yes. Import `.srt` or `.vtt` files to replace the auto-generated transcript.
+### How do I correct a word?
+Tap the captions and choose **Edit Text**. **Find** and **Replace All** fix a name everywhere.
 
-### Can I export my transcript?
-Yes — as `.srt` or plain text from the editor menu. You can also export the raw audio file if you want to do the captions elsewhere (and import back).
-
----
-
-## AI Backgrounds
-
-### What are AI Backgrounds?
-Lappaa reads the mood and content of your transcript using a local AI model and generates a matching background image — entirely on your device. No prompt, no cloud, no account.
-
-### Which devices support AI Backgrounds?
-iPhone 15 Pro and any newer iPhone or iPad (M-series) with equivalent or greater neural hardware. Requires iOS 26.0 or later.
-
-### Why isn't AI Backgrounds available on my device?
-AI Backgrounds uses Apple's Intelligence framework, which requires specific neural hardware. This is an Apple hardware requirement, not a Lappaa limitation.
+### Can I translate the captions?
+Yes. Tap the captions, open **Translate** and choose a language.
 
 ---
 
-## Audio Mastering *(Lappaa Pro)*
+## Backgrounds
 
-### What is Audio Mastering?
-It measures your audio's loudness and normalizes it to a target level after recording or audio import: your video sounds consistent and right on any platform.
+### Why can't I make a background image?
+It needs Apple Intelligence: iPhone 15 Pro or later, or an iPad or Mac with M1 or later. On iOS 27, turn on **Settings › Image Generation › Generate Background Images** first.
 
-### What LUFS target should I use?
+### What can I use on other devices?
+A photo, your own video, a colour or a gradient.
 
-LUFS (Loudness Units Full Scale) measures perceived audio loudness. Different platforms have different targets:
+---
 
-| Content | Recommended Target | Reason |
-|---------|-------------------|--------|
-| Music / DJ clips for Instagram or TikTok | -14 LUFS | Prevents your audio being ducked by the algorithm |
-| Voice notes / talk content | -23 LUFS | EBU R128 broadcast standard |
-| General social media | -16 to -18 LUFS | Safe middle ground |
+## Joining clips
 
-If you're posting music and it sounds quieter than everything else in the feed, try -14 LUFS.
+### How do I join clips into one video?
+Open **Library › Collections** and tap **+**, or select clips in the Library and tap **Stitch**. Building and playing a collection is free; exporting it is part of Lappaa Pro.
 
-### Will it distort my audio?
-No. Lappaa applies a safety limiter at -2 dBTP to prevent clipping before and after normalization.
+### Can I add an intro and music?
+Yes. A collection has places for an intro and an outro, and **Background Music** goes down while someone speaks.
+
+---
+
+## Exporting
+
+### Where can I share my videos?
+In any app that takes a video. The share sheet opens when the export is ready.
+
+### Where is the video I exported?
+In **Library › Exports**. By default it is kept there for 48 hours after you share it.
+
+### Can I use other apps while it exports?
+Yes. A notification says when the video is ready. An export with video or transitions may wait until Lappaa is open.
+
+### Why is there a watermark?
+Free exports have a small one. Lappaa Pro removes it.
+
+---
+
+## Library and backup
+
+### Does Lappaa delete my recordings?
+No. It tidies up older *versions* of a recording, never the recording or its last version. Change the rules in **Settings › Manage Storage**, or turn on **Never Delete Automatically**.
+
+### I deleted something by mistake
+Recordings you delete stay in **Recently Deleted** for 30 days, or as long as you choose.
+
+### How do I move to a new device?
+**Settings › Back Up and Restore**. Save the backup file somewhere both devices reach, such as iCloud Drive, and restore it on the new one.
 
 ---
 
 ## Lappaa Pro
 
-### What does Pro include?
-- **Import audio/video** — from the iOS Files app, from video files in your Photo Library, or from your Clipboard
-- **No watermark** on exports
-- **Audio Mastering** with adjustable LUFS target (-23 to -14)
-- **Word-by-word caption generation** (on supported devices)
+### What does Pro add?
+Exports without the watermark, exporting collections, video over your clips, Reduce Noise, your own loudness target, importing several files at once, and applying a look to many clips.
 
-### How do I get Pro?
-Open Lappaa → Settings → Lappaa Pro. Choose from weekly, monthly, yearly, or a one-time Lifetime purchase. All billing is through Apple.
+### How do I restore my purchase?
+**Settings › Upgrade › Restore Purchases**. The purchase belongs to your Apple Account.
 
-### How do I restore my purchase on a new device?
-Settings → Lappaa Pro → Restore Purchases. Your purchase is tied to your Apple ID.
-
-### How do I cancel my subscription?
-iPhone Settings → Apple ID → Subscriptions → Lappaa.
+### How do I cancel a subscription?
+iPhone **Settings › your name › Subscriptions › Lappaa**. When it ends, nothing is deleted and everything stays editable.
 
 ---
 
-## Importing Media *(Pro)*
+## Contact
 
-### What can I import?
-- **Files app** — common media formats (MP3, AAC, WAV, FLAC, M4A, and more)
-- **Photos** — any video in your library
-- **Clipboard** — copied media files or URLs
-
-### How do I import a video I filmed?
-Long press the Import button in the Recorder view → choose Photos → select your video. Lappaa will import it automatically.
-
-### Does Lappaa compress my imported audio?
-All imported audio is converted to 44.1kHz AAC for internal processing. This happens in the background. For export, Audio Mastering *(Pro)* then normalizes the loudness to your chosen target.
-
----
-
-## Exporting & Sharing
-
-### Where can I share my videos?
-Anywhere that accepts video. Lappaa uses the native iOS Share Sheet — you can send directly to Instagram, TikTok, Youtube, WhatsApp, Signal, Telegram, iMessage, save to Files, or save to Photos.
-
-### How do I auto-save every export to my Photo Library?
-Settings → Auto-Save to Photos → On.
-
-### Why is there a watermark on my export?
-Watermark-free exports are a Lappaa Pro feature. Upgrade to remove it.
-
----
-
-## Storage & Drafts
-
-### How does Lappaa manage storage?
-Drafts are stored locally. Automatic cleanup rules (all configurable in Settings):
-- **Active drafts** — deleted after 7 days
-- **Exported drafts** — deleted after 30 days
-- **Archived drafts** — never automatically deleted
-
-You can also delete any draft manually at any time.
-
-### What does archiving a draft do?
-Archiving protects a draft from all automatic cleanup, permanently. Use it for recordings you want to keep indefinitely.
-
----
-
-## Siri, Widgets & Shortcuts
-
-### How do I set up the Siri Shortcut?
-Say "Hey Siri, Start Recording in Lappaa" to start hands-free recording.
-
-### How do I add the Control Center widget?
-Control Center → look for Lappaa in the available controls list.
-
-### How do I add the Home Screen widget?
-Long press your Home Screen → tap **+** → search "Lappaa" → add your preferred widget size.
-
----
-
-## Troubleshooting
-
-### Microphone isn't recording
-iPhone Settings → Privacy & Security → Microphone → enable Lappaa.
-
-### Camera isn't recording
-iPhone Settings → Privacy & Security → Camera → enable Lappaa.
-
-### AI Backgrounds  isn't available
-Confirm you have iPhone 15 Pro or newer and are running iOS 26.0 or later.
-
-### Live Activity isn't showing during recording
-iPhone Settings → Lappaa → Live Activities → enable.
-
----
-
-## Contact & Feedback
-
-Found a bug or have a feature idea? [Open an issue](https://github.com/petrikaj/lappaa/issues) or use the feedback option inside the app.
-
-Lappaa is built by an independent European developer — feedback is read and genuinely appreciated.
+Found a bug or have an idea? [Open an issue](https://github.com/petrikaj/lappaa/issues) or write to support at lappaa.com. Lappaa is made by an independent European developer, and every message is read.
 
 ---
 
