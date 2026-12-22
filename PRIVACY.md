@@ -101,7 +101,7 @@ Lappaa is developed in Europe and built with GDPR compliance as a structural def
 
 ## Children
 
-Lappaa does not collect personal data from anyone, children included.
+Lappaa does not collect personal data from anyone.
 
 ---
 

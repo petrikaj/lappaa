@@ -89,7 +89,7 @@ Lappaa Pro is a weekly, monthly or yearly subscription, or a one-time purchase. 
 3. **Trim.** Drag the yellow handles on the timeline. Silence at both ends is already trimmed off as a suggestion.
 4. **Export.** Tap **Export**, then choose where the video goes.
 
-To make the next clip faster, tap the **Looks** button at the top of the editor, choose a look you like, and set it with **Use for New Clips** (double-tapping a look does the same).
+To make the next clip faster, tap the **Looks** button at the top of the editor, then **Looks**. Swipe a look to the left, or touch and hold it, and choose **Use for New Clips**.
 
 ---
 
@@ -129,12 +129,12 @@ Choose the language you will speak from the language button on the main screen *
 
 **How to Use:**
 
-1. Tap **Script** on the main screen, then **Scripts…**.
+1. Tap **Script** on the recording screen. The first time, it opens your scripts. Later, touch and hold it and choose **Scripts…**.
 2. Tap **+**, then write or paste the text. The first line is the script's name.
 3. Choose the script. It appears at the top of the recorder.
 4. Start recording: the text starts to scroll.
 
-**Settings:** Speed 1–10, text size, and **Mirrored** for a teleprompter glass. Pause the scrolling or go back to the start at any time.
+**Settings:** Speed 1–10, text size, and **Mirrored** for a teleprompter glass. Pause the scrolling or go back to the start at any time. To hide the script or show it again, tap **Script**.
 
 ### Recorder Styles
 
@@ -362,12 +362,14 @@ Eight ready-made looks, each laid out for all three formats: Midnight Studio, Su
 2. Tap the **Looks** button at the top left and choose **Save as Look**.
 3. Give it a name.
 
+New clips start with it from then on, unless you turn off **Make New Looks the Default** in Settings.
+
 A look keeps a layout for every format it was saved in, and is adapted to the others.
 
 ### Using a Look
 
 - **For this clip:** Open **Looks** and tap one.
-- **For every new clip:** Double-tap a look, or choose **Use for New Clips**. Each format can have its own.
+- **For every new clip:** Swipe a look to the left, or touch and hold it, and choose **Use for New Clips**. Each format can have its own.
 - **On many clips at once (Pro):** Select them in the Library and tap **Look**.
 
 ### Changing a Look Later

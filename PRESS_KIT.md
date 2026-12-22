@@ -93,7 +93,7 @@ For cutting footage on several tracks, CapCut, Instagram Edits and Adobe Premier
 ## Screenshots & Assets
 
 - [`lappaa_logo_1024.png`](assets/app/lappaa_logo_1024.png) — app icon, 1024 × 1024
-- [`4tile_fullhd.png`](assets/app/4tile_fullhd.png) — four screens on brand red, 1920 × 1080
+- [`4tile_fullhd.png`](assets/app/4tile_fullhd.png) — four screens on red, 1920 × 1080
 - [`screen_captions.jpg`](assets/app/screen_captions.jpg), [`screen_recorder.jpg`](assets/app/screen_recorder.jpg), [`screen_looks.jpg`](assets/app/screen_looks.jpg), [`screen_scenes.jpg`](assets/app/screen_scenes.jpg), [`screen_collection.jpg`](assets/app/screen_collection.jpg), [`screen_teleprompter.jpg`](assets/app/screen_teleprompter.jpg) — iPhone screens, 1206 × 2622
 
 ---
